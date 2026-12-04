@@ -1,121 +1,112 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
 import './App.css'
+import Header from './components/Header'
+import About from './components/About'
+import Lista from '.components/Lista'
+import Habilidades from './components/Habilidades'
+import Contacto from './components/Contacto'
 
-function App() {
-  const [count, setCount] = useState(0)
+const educacion =[
+  {
+    titulo : "Ingenieria en sistemas",
+    lugar: "UFPSO ocaña",
+    fecha: '2024 - actualidad',
+    descripcion : "actualmente cursando el tercer semestre ",
+  }
+]
 
+const proyectos =[
+  {
+    titulo: "Hoja de vida",
+    lugar: "Poyecto personal",
+    fecha: "2026",
+    descripcion: "Pagina web hecha con react de mi hoja de vida",
+  },
+  {
+    titulo : "Software Louryx (sistema pos o sas)",
+    lugar: "sistema sas o pos en convencion",
+    fecha: "2026",
+    descripcion: "Sistema de caja de cobro para local de perfumes y historial de facturas y inventario ",
+    link: ""
+  },
+  {
+    titulo: "Software Zona orignals (sistema pos o sas)",
+    lugar: "sistema sas o pos ocaña",
+    fecha: "2026",
+    descripcion: "Sistema de caja cobro para local de celulares y complementos para celulares moviles y historias de facturas",
+    link: "https://github.com/jmriosm-ship-it/poss-zona-origin.git"
+  },
+  {
+    titulo: "Software Leonfit (sistema pos o sas)",
+    lugar: "sistema sas o pos en convencion",
+    fecha: "2026",
+    descripcion: "Sistema de caja cobro para local de suplementos deportivos y complementos para gym y historias de facturas",
+    link:""
+  },
+  {
+    titulo: "Software Desechables (Sistema pos o sas)",
+    lugar: "sistema sas o pos en convencion",
+    fecha: "2026",
+    descripcion: "sistema de caja de cobro para local de suplementos deportivos y complementos para gym y historias de facturas",
+    link: ""
+  },
+  {
+    titulo: "pagina web louryx",
+    lugar: "convencion",
+    fecha: "2026",
+    descripcion: "pagina web para local y facilitar el catalogo y la compro online",
+    link_web: "",
+    link_repo: ""
+  },
+  {
+    titulo:"pagina web quality shop",
+    lugar:"ocaña",
+    fecha:"2026",
+    descripcion:"pagina web para facilitar la compra de ropa online y catalogo",
+    link_web:"",
+    link_repo:"",
+  },
+  {
+    titulo:"pagina web zona originals",
+    lugar:"ocaña",
+    fecha:"2026",
+    descripcion:"pagina web para facilitar la compra de celulares y consultar precios, garantias, creditos",
+    link_web:"",
+    link_repo:"",
+  },
+  {
+    titulo:"pagina web leonfit",
+    lugar:"convencion",
+    fecha:"2026",
+    descripcion:"pagina web para suplementos deportivos y facilitar la compra online y compras en otro departamentos",
+    link_web:"",
+    link_repo:"",
+  },
+  {
+    titulo:"pagina web lattafa",
+    lugar:"ocaña",
+    fecha:"2026",
+    descripcion:"pagina web para perfumes y relojes originales",
+    link_web:"en desarrollo",
+    link_repo:"en desarrollo",
+  }
+]
+
+const habilidades =["HTML", "CSS", "JavaScript", "react", "Java", "Java FX", "Spring boot", "MySQL", "Git", "Maven", "PHP"]
+
+function App (){
   return (
-    <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
-          </p>
-        </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
-
-      <div className="ticks"></div>
-
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
+    <main>
+    <Header/>
+    <About/>
+    <Lista titulo="Educacion" items={educacion}/>
+    <Lista titulo="Proyectos" items={proyectos}/>
+    <Habilidades Lista ={habilidades}/>
+    <Contacto 
+    correo="jesusmanuelriosmejia62@gmail.com"
+    github="en proceso"
+    linkedin="Ninguno"
+    />
+    </main>
   )
 }
 
