@@ -1,7 +1,7 @@
 import './App.css'
 import Header from './components/Header'
 import About from './components/About'
-import Lista from '.components/Lista'
+import Lista from './components/Lista'
 import Habilidades from './components/Habilidades'
 import Contacto from './components/Contacto'
 
