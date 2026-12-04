@@ -100,7 +100,7 @@ function App (){
     <About/>
     <Lista titulo="Educacion" items={educacion}/>
     <Lista titulo="Proyectos" items={proyectos}/>
-    <Habilidades Lista ={habilidades}/>
+    <Habilidades Lista ={habilidades} />
     <Contacto 
     correo="jesusmanuelriosmejia62@gmail.com"
     github="en proceso"
